@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+streamlit
+diffusers
+transformers
+accelerate
+torch
+Pillow
+requests
+pydantic
